@@ -1,6 +1,6 @@
 ---
 title: "Erkältung – was wirklich hilft: Schlaf, Zink, NAC und Antioxidantien"
-published: "2026-11-17"
+published: "2026-11-15"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Immunsystem", "Supplements", "Gesundheit"]
@@ -8,9 +8,9 @@ topics: ["Immunsystem", "Supplements", "Gesundheit"]
 
 # Erkältung – was wirklich hilft: Schlaf, Zink, NAC und Antioxidantien — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/7709044334724746518
+**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
 
-**Instagram:** https://www.instagram.com/p/Df1bsoDC3mk/
+**Instagram:** https://www.instagram.com/reel/REEL_ID/
 
 **Stand der Recherche:** 2026-11-15
 
@@ -48,7 +48,17 @@ topics: ["Immunsystem", "Supplements", "Gesundheit"]
 8. **Fachinformation ACC akut (Acetylcystein) Brausetabletten.** *fachinfo.de* — Zugelassen zur Schleimlösung bei akuten Atemwegserkrankungen mit zähem Schleim. Grenze: Die Zulassung belegt die Schleimlösung, nicht eine Verkürzung der Erkältungsdauer.
 9. **Hemilä H, Chalker E (2013). Vitamin C for preventing and treating the common cold.** *Cochrane Database Syst Rev (1):CD000980.* DOI: https://doi.org/10.1002/14651858.CD000980.pub4 — 29 Vergleiche mit 11 306 Teilnehmenden zur Vorbeugung: in der Allgemeinbevölkerung RR 0,97 (0,94–1,00); bei Marathonläufer:innen, Skifahrer:innen und Soldaten unter subarktischer Belastung RR 0,48 (0,35–0,64). Dauerhafte Einnahme verkürzt die Dauer um 8 % bei Erwachsenen und 14 % bei Kindern. In den 7 therapeutischen Vergleichen (3 249 Episoden) „no consistent effect of vitamin C was seen on the duration or severity of colds“.
 10. **Klein EA, Thompson IM, Tangen CM et al. (2011). Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).** *JAMA 306:1549–1556.* DOI: https://doi.org/10.1001/jama.2011.1437 — 34 887 randomisierte Männer; 400 IE/Tag all-rac-α-Tocopherylacetat erhöhten das Prostatakarzinomrisiko signifikant (HR 1,17; 99 % KI 1,004–1,36; p = 0,008). Belegt, dass „mehr Antioxidans“ nicht automatisch besser ist.
+
 11. **SaliNAC Nasenspray (InfectoPharm) und aeromuc Nasenspray – Produktinformationen.** — Hypertone Kochsalzlösung mit N-Acetylcystein; beide sind als Medizinprodukt in Verkehr, nicht als zugelassenes Arzneimittel. Grenze: Für die Wirkung an der Nasenschleimhaut gibt es keine mit der oralen Schleimlösung vergleichbare Evidenz.
+
+## Werbung
+
+- Das Video enthält eine gekennzeichnete Anzeige für NIGELA Schwarzkümmelöl (nigela.de,
+  Rabattcode LYTEX). Das Banner trägt ein eigenes ANZEIGE-Badge und steht in einem eigenen
+  Panel.
+- Die wissenschaftliche Einordnung bleibt davon unberührt: Für Schwarzkümmelöl gibt es bei
+  Erkältungen keine Wirksamkeitsbelege, und genau das steht unmittelbar vor der Anzeige im
+  Bild.
 
 ## Musik und Sound
 
@@ -57,6 +67,6 @@ topics: ["Immunsystem", "Supplements", "Gesundheit"]
 
 ## Changelogs
 
-- 2026-11-15: Quellenliste angelegt.
+- 2026-11-15: Quellenliste angelegt. Die Aussage „Zink halbiert die Erkältungsdauer“ wurde im Video gegen die Cochrane-Daten (im Mittel −2,4 Tage, niedrige Vertrauenswürdigkeit) eingeordnet. Schwarzkümmel und Astaxanthin werden ausdrücklich als Beispiele ohne Erkältungs-Evidenz markiert.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

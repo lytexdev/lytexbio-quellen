@@ -24,16 +24,16 @@ Dieses öffentliche Repository sammelt die Studien, Reviews, Leitlinien und weit
 Auch zu meinen Kurzvideos findest du hier die zugehörigen Quellen. Da TikToks und Reels Inhalte stark verkürzen, liefern die Quellenlisten den Kontext und die Einschränkungen, die im Video selbst keinen Platz haben.
 
 <!-- SHORTS:START -->
+- **2026-11-24** — [LSD-Derivate vs. echtes LSD-25](shorts/2026/LSD-Derivate-vs-LSD-25.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-23** — [Wie man Vitamin D richtig einstellt](shorts/2026/Vitamin-D-richtig-einstellen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-23** — [Koffein, Kaffee und Energy Drinks](shorts/2026/Koffein-Kaffee-Energy-Drinks.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-23** — [Blutwerte bei Krafttraining](shorts/2026/Blutwerte-bei-Krafttraining.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-11-19** — [Daridorexant – modernes Schlafmittel](shorts/2026/Schlaf-Daridorexant.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-11-18** — [Wie wirkt Ibuprofen und warum 800 mg nicht stärker gegen Schmerz hilft](shorts/2026/Wie-wirkt-Ibuprofen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-17** — [Erkältung – was wirklich hilft: Schlaf, Zink, NAC und Antioxidantien](shorts/2026/Erkaeltung-schneller-gesund.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-17** — [Wie entsteht eine Thrombose – Virchow-Trias, Lungenembolie und was wirklich vorbeugt](shorts/2026/Wie-entsteht-eine-Thrombose.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-17** — [Krebs-Mythen auf Social Media – basische Ernährung, Fleisch, Zuckerentzug und Vitamin D3](shorts/2026/Social-Media-Krebs-Mythen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-17** — [Kalorien und Kaloriendefizit – warum du zu- und abnimmst](shorts/2026/Kalorien-und-Kaloriendefizit.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-11-16** — [Aniracetam Nootropikum?](shorts/2026/Nootropika-Aniracetam.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-15** — [Schilddrüse erklärt – T4, T3, TSH, Hashimoto und die richtige Diagnostik](shorts/2026/Schilddruese-Guide.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-15** — [PPI – wie Pantoprazol und Omeprazol wirklich wirken](shorts/2026/PPI-Pantoprazol-Omeprazol.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-15** — [Elvanse / Vyvanse – warum Lisdexamfetamin erst im Körper aktiv wird](shorts/2026/Elvanse-Vyvanse-Lisdexamfetamin.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-15** — [Blutdrucksenker – 4 Gruppen, 4 Mechanismen](shorts/2026/Blutdrucksenker-4-Gruppen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-13** — [Synthetische Cannabinoide – legale THC-Alternativen?](shorts/2026/Synthetische-Cannabinoide.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-13** — [Eisenmangel feststellen – die 5 Blutwerte](shorts/2026/Eisenmangel-feststellen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 <!-- SHORTS:END -->
 
 ## Quellen finden
