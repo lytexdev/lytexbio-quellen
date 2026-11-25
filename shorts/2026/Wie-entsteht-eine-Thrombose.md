@@ -8,9 +8,9 @@ topics: ["Gefäße", "Gerinnung", "Gesundheit"]
 
 # Wie entsteht eine Thrombose — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7710947392048205078
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgCow8bizNN/
 
 **Stand der Recherche:** 2026-11-17
 
@@ -45,6 +45,7 @@ topics: ["Gefäße", "Gerinnung", "Gesundheit"]
 
 ## Changelogs
 
-- 2026-11-17: Quellenliste angelegt. Zwei inhaltliche Eingriffe: Die Bezeichnung „Wirtschafts-Trias" wird im Bild zur Virchow-Trias korrigiert, und die Aussage, Thrombozyten seien „die gerinnungshemmenden Plättchen", wurde aus dem Schnitt entfernt – sie sind gerinnungsfördernd.
+- 2026-11-25: Videolinks eingefügt.
+- 2026-11-17: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung. Bei Verdacht auf eine Thrombose oder Lungenembolie: sofort ärztliche Hilfe, im Notfall 112.

@@ -8,9 +8,9 @@ topics: ["Drogenaufklärung", "Harm Reduction", "Pharmakologie", "Notfall"]
 
 # Aufklärung: Opioide & Opiate — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7711358922040380694
 
-**Instagram:** https://www.instagram.com/lytexbio/
+**Instagram:** https://www.instagram.com/p/DgHQu4cxxYK/
 
 **Stand der Recherche:** 2026-11-13
 
@@ -41,6 +41,7 @@ topics: ["Drogenaufklärung", "Harm Reduction", "Pharmakologie", "Notfall"]
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-13: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung. Keine Konsumaufforderung. Im Notfall 112 rufen – der Anruf ist straffrei. Naloxon-Nasenspray gibt es in Deutschland auf Rezept; Beratung bieten Hausärztinnen und Hausärzte, Suchtberatungsstellen und Drogennotdienste.

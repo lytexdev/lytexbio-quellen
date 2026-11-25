@@ -8,9 +8,9 @@ topics: ["Onkologie", "Faktencheck", "Ernährung"]
 
 # Krebs-Mythen auf Social Media — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7710581064250445078
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgAGGWIiYXz/
 
 **Stand der Recherche:** 2026-11-17
 
@@ -48,6 +48,7 @@ topics: ["Onkologie", "Faktencheck", "Ernährung"]
 
 ## Changelogs
 
-- 2026-11-17: Quellenliste angelegt. Zwei inhaltliche Eingriffe: Die Aussage „verarbeitetes rotes Fleisch" wird im Bild auf die beiden getrennten IARC-Gruppen aufgelöst, und der Abschnitt über Chemotherapie („um den gesamten Körper zu zerstören") wurde geschnitten, weil die Formulierung sachlich schief ist – Chemotherapie wirkt systemisch vor allem auf schnell teilende Zellen, daneben stehen Operation, Bestrahlung, zielgerichtete Therapien und Immuntherapie.
+- 2026-11-25: Videolinks eingefügt.
+- 2026-11-17: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung. Bei einer Krebserkrankung entscheidet immer das behandelnde onkologische Team.

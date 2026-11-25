@@ -8,9 +8,9 @@ topics: ["Supplements", "Antioxidantien", "Sport", "Regeneration"]
 
 # Aufklärung: Astaxanthin — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709447837284568342
 
-**Instagram:** https://www.instagram.com/lytexbio/
+**Instagram:** https://www.instagram.com/p/Df4x2LTRqJn/
 
 **Stand der Recherche:** 2026-11-13
 
@@ -33,8 +33,13 @@ topics: ["Supplements", "Antioxidantien", "Sport", "Regeneration"]
 1. **Liu S, Yao W, Wei Y, Azhati S, Wu Y, Zhong W, Wang P, Dai H, Zhao K, Liu C (2026). The Effects of Astaxanthin Supplementation on Exercise Recovery Biomarkers and Exercise Performance: A Systematic Review and Meta-Analysis.** *Nutrients 18(10):1570.* DOI: https://doi.org/10.3390/nu18101570 — PRISMA-2020-Review, Suche bis Januar 2026, 24 randomisierte kontrollierte Studien. Signifikante Senkung von Creatinkinase (SMD −0,45; 95 % KI −0,83 bis −0,07) und Laktatdehydrogenase (SMD −0,93; 95 % KI −1,39 bis −0,48, hohe Heterogenität). Keine signifikanten Effekte auf Malondialdehyd, Interleukin-6, VO₂max, Zeitfahren oder maximale Leistung. Fazit der Autoren: eher Regeneration als Leistungssteigerung; weitere ausreichend gepowerte Studien nötig.
 2. **Wei Y, Liu S, You T, Liu X, Zhong W, Wu Y, Azhati S, Han Q, Jiang W, Liu C (2026). The Effects of Seaweed and Microalgae Supplementation on Exercise Performance and Recovery: A Systematic Review and Meta-Analysis.** *Nutrients 18(8):1289.* DOI: https://doi.org/10.3390/nu18081289 — 22 RCTs (n = 822) zu Spirulina, Chlorella, Braunalgen-Polysacchariden und Astaxanthin. Creatinkinase signifikant reduziert (SMD −0,78); Leistungseffekte vor allem bei Chlorella und in aeroben Kontexten, nicht spezifisch für Astaxanthin.
 
+## Werbung
+
+- Das Video enthält eine gekennzeichnete Anzeige für NIGELA Schwarzkümmelöl (nigela.de, Rabattcode LYTEX)
+
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-13: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

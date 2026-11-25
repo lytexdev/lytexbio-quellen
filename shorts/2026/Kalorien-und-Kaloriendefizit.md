@@ -8,9 +8,9 @@ topics: ["Ernährung", "Stoffwechsel", "Abnehmen"]
 
 # Kalorien und Kaloriendefizit — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7711131946939682070
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgEvdYEx75L/
 
 **Stand der Recherche:** 2026-11-17
 
@@ -45,6 +45,7 @@ topics: ["Ernährung", "Stoffwechsel", "Abnehmen"]
 
 ## Changelogs
 
-- 2026-11-17: Quellenliste angelegt. Im Bild korrigiert: Die Alltagsbewegung heißt NEAT (Non-Exercise Activity Thermogenesis), im Rohmaterial wird sie „NEED" genannt.
+- 2026-11-25: Videolinks eingefügt.
+- 2026-11-17: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

@@ -8,9 +8,9 @@ topics: ["Supplements", "Blutdruck", "Blutzucker", "Pflanzenstoffe"]
 
 # Aufklärung: Schwarzkümmelöl — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709787653721296150
 
-**Instagram:** https://www.instagram.com/lytexbio/
+**Instagram:** https://www.instagram.com/p/Df6-lg8xCFJ/
 
 **Stand der Recherche:** 2026-11-13
 
@@ -39,8 +39,13 @@ topics: ["Supplements", "Blutdruck", "Blutzucker", "Pflanzenstoffe"]
 5. **He Y, Hu X, Chang L, Liu S, Lv L, Qin G, Jiang L (2024). Meta-analysis of randomized controlled trials assessing the efficacy of Nigella supplementation for allergic rhinitis treatment.** *Front Pharmacol 15:1417013.* DOI: https://doi.org/10.3389/fphar.2024.1417013 — 8 Studien. Deutlich höhere Gesamtansprechrate (OR 4,24; 95 % KI 2,57–7,27) und bessere nasale Symptome (MD −2,60). Nebenwirkungen vorübergehend und ohne Gruppenunterschied. Die Autoren weisen ausdrücklich auf die geringe Studienzahl und die niedrige methodische Qualität hin.
 6. **Nikakhlagh S, Rahim F, Aryani FHN, Syahpoush A, Brougerdnya MG, Saki N (2011). Herbal treatment of allergic rhinitis: the use of Nigella sativa.** *Am J Otolaryngol 32:402–407.* DOI: https://doi.org/10.1016/j.amjoto.2010.07.019 — prospektive Doppelblindstudie, 66 Patientinnen und Patienten, Nigella-sativa-Öl über 30 Tage. Besserung von Nasenverstopfung, Juckreiz, Fließschnupfen und Niesattacken innerhalb der ersten zwei Wochen.
 
+## Werbung
+
+- Das Video enthält eine gekennzeichnete Anzeige für NIGELA Schwarzkümmelöl (nigela.de, Rabattcode LYTEX)
+
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-13: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

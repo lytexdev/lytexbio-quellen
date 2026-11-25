@@ -8,9 +8,9 @@ topics: ["Endokrinologie", "Hormone", "Gesundheit"]
 
 # Schilddrüse erklärt – T4, T3, TSH, Hashimoto und die richtige Diagnostik — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7711297221500816662
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgFVM79xlhm/
 
 **Stand der Recherche:** 2026-11-15
 
@@ -52,6 +52,7 @@ topics: ["Endokrinologie", "Hormone", "Gesundheit"]
 
 ## Changelogs
 
-- 2026-11-15: Quellenliste angelegt. Zwei inhaltliche Eingriffe: Die im Rohmaterial genannte „HPTA-Achse“ wird im Bild zur HPT-Achse korrigiert, und der Abschnitt zur Bestimmung von Reverse T3 bei vermuteten „Konversionsstörungen“ wurde geschnitten, weil die Fachgesellschaften davon abraten.
+- 2026-11-25: Videolinks eingefügt.
+- 2026-11-15: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

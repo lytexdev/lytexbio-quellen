@@ -59,4 +59,5 @@ topics: ["Drogen Aufklärung", "Neurowissenschaft", "Cannabis"]
 
 - 2026-11-09: Videolinks eingefügt.
 - 2026-11-03: Quellenliste angelegt.
+
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

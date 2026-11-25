@@ -1,6 +1,6 @@
 ---
 title: "Aufklärung: LSD-Derivate – das „legale“ LSD?"
-published: "2026-11-13"
+published: "2026-11-21"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Drogenaufklärung", "Harm Reduction", "Recht", "Psychedelika"]
@@ -8,9 +8,9 @@ topics: ["Drogenaufklärung", "Harm Reduction", "Recht", "Psychedelika"]
 
 # Aufklärung: LSD-Derivate — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7710166307857059094
 
-**Instagram:** https://www.instagram.com/lytexbio/
+**Instagram:** https://www.instagram.com/p/Df9jZnmxl_Y/
 
 **Stand der Recherche:** 2026-11-13
 
@@ -41,6 +41,7 @@ topics: ["Drogenaufklärung", "Harm Reduction", "Recht", "Psychedelika"]
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-13: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung. Keine Konsumaufforderung – Hilfe und Beratung gibt es bei Suchtberatungsstellen, im Notfall unter 112.

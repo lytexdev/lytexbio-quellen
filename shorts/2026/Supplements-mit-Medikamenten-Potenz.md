@@ -1,6 +1,6 @@
 ---
 title: "Supplements mit Medikamenten-Potenz"
-published: "2026-11-11"
+published: "2026-11-24"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Supplements", "Pharmakologie", "Ernährung"]
@@ -8,9 +8,9 @@ topics: ["Supplements", "Pharmakologie", "Ernährung"]
 
 # Supplements mit Medikamenten-Potenz — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7711702287223246083
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgIOkSFx35U/
 
 **Stand der Recherche:** 2026-11-11
 
@@ -42,6 +42,7 @@ topics: ["Supplements", "Pharmakologie", "Ernährung"]
 
 ## Changelogs
 
-- 2026-11-12: Quellenliste angelegt.
+- 2026-11-25: Videolinks eingefügt.
+- 2026-11-18: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

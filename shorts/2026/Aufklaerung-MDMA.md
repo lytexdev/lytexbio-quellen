@@ -56,4 +56,5 @@ topics: ["Drogen Aufklärung", "Pharmakologie", "MDMA"]
 
 - 2026-11-09: Videolinks eingefügt.
 - 2026-11-04: Quellenliste angelegt
+
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

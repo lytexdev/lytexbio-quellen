@@ -8,9 +8,9 @@ topics: ["Schlaf", "Pharmakologie", "Neurowissenschaft"]
 
 # Daridorexant – modernes Schlafmittel — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709169941395852547
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Df3z_LNx_w5/
 
 **Stand der Recherche:** 2026-11-11
 
@@ -35,6 +35,7 @@ topics: ["Schlaf", "Pharmakologie", "Neurowissenschaft"]
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-16: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

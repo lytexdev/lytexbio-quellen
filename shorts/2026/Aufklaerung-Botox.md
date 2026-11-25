@@ -8,9 +8,9 @@ topics: ["Pharmakologie", "Neurowissenschaft", "Ästhetik"]
 
 # Aufklärung: BOTOX — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709446003493014806
 
-**Instagram:** https://www.instagram.com/lytexbio/
+**Instagram:** https://www.instagram.com/p/Df4OQofiija/
 
 **Stand der Recherche:** 2026-11-13
 
@@ -35,6 +35,7 @@ topics: ["Pharmakologie", "Neurowissenschaft", "Ästhetik"]
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-13: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

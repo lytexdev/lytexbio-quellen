@@ -1,6 +1,6 @@
 ---
 title: "PPI – wie Pantoprazol und Omeprazol wirklich wirken"
-published: "2026-11-15"
+published: "2026-11-25"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Pharmakologie", "Magen-Darm", "Gesundheit"]
@@ -43,6 +43,6 @@ topics: ["Pharmakologie", "Magen-Darm", "Gesundheit"]
 
 ## Changelogs
 
-- 2026-11-15: Quellenliste angelegt. Der im Rohmaterial enthaltene „Fun Fact“, Reflux komme oft von zu wenig statt zu viel Magensäure, wurde aus dem Schnitt entfernt – dafür gibt es keine belastbare Evidenz, und die Wirksamkeit der Säurehemmung bei Refluxkrankheit spricht dagegen.
+- 2026-11-15: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

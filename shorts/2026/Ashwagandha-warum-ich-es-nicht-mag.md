@@ -8,9 +8,9 @@ topics: ["Supplements", "Stress", "Cortisol", "Pharmakologie"]
 
 # Warum ich Ashwagandha nicht mag — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709070243880078614
 
-**Instagram:** https://www.instagram.com/lytexbio/
+**Instagram:** https://www.instagram.com/p/Df2CuGzRePG/
 
 **Stand der Recherche:** 2026-11-12
 
@@ -42,6 +42,7 @@ topics: ["Supplements", "Stress", "Cortisol", "Pharmakologie"]
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-12: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

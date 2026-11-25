@@ -8,9 +8,9 @@ topics: ["Biohacking", "Pharmakologie", "Herz-Kreislauf"]
 
 # Tadalafil (Cialis) als Biohacking? — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709862954627353878
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Df9EeuYRoF-/
 
 **Stand der Recherche:** 2026-11-11
 
@@ -38,6 +38,7 @@ topics: ["Biohacking", "Pharmakologie", "Herz-Kreislauf"]
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-17: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

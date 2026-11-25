@@ -8,9 +8,9 @@ topics: ["Immunsystem", "Supplements", "Gesundheit"]
 
 # Erkältung – was wirklich hilft: Schlaf, Zink, NAC und Antioxidantien — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709044334724746518
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Df1bsoDC3mk/
 
 **Stand der Recherche:** 2026-11-15
 
@@ -51,15 +51,6 @@ topics: ["Immunsystem", "Supplements", "Gesundheit"]
 
 11. **SaliNAC Nasenspray (InfectoPharm) und aeromuc Nasenspray – Produktinformationen.** — Hypertone Kochsalzlösung mit N-Acetylcystein; beide sind als Medizinprodukt in Verkehr, nicht als zugelassenes Arzneimittel. Grenze: Für die Wirkung an der Nasenschleimhaut gibt es keine mit der oralen Schleimlösung vergleichbare Evidenz.
 
-## Werbung
-
-- Das Video enthält eine gekennzeichnete Anzeige für NIGELA Schwarzkümmelöl (nigela.de,
-  Rabattcode LYTEX). Das Banner trägt ein eigenes ANZEIGE-Badge und steht in einem eigenen
-  Panel.
-- Die wissenschaftliche Einordnung bleibt davon unberührt: Für Schwarzkümmelöl gibt es bei
-  Erkältungen keine Wirksamkeitsbelege, und genau das steht unmittelbar vor der Anzeige im
-  Bild.
-
 ## Musik und Sound
 
 - Musik: „Phoenix“ – Scott Buckley (CC BY 4.0, scottbuckley.com.au)
@@ -67,6 +58,7 @@ topics: ["Immunsystem", "Supplements", "Gesundheit"]
 
 ## Changelogs
 
-- 2026-11-15: Quellenliste angelegt. Die Aussage „Zink halbiert die Erkältungsdauer“ wurde im Video gegen die Cochrane-Daten (im Mittel −2,4 Tage, niedrige Vertrauenswürdigkeit) eingeordnet. Schwarzkümmel und Astaxanthin werden ausdrücklich als Beispiele ohne Erkältungs-Evidenz markiert.
+- 2026-11-25: Videolinks eingefügt.
+- 2026-11-15: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

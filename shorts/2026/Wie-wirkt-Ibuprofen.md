@@ -8,9 +8,9 @@ topics: ["Pharmakologie", "Schmerz", "Gesundheit"]
 
 # Wie wirkt Ibuprofen – und warum 800 mg nicht stärker gegen Schmerz hilft — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7710276476557462806
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Df_l3i2RMpI/
 
 **Stand der Recherche:** 2026-11-17
 

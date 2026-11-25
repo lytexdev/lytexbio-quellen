@@ -8,9 +8,9 @@ topics: ["ADHS", "Pharmakologie", "Stimulanzien"]
 
 # Elvanse / Vyvanse – warum Lisdexamfetamin erst im Körper aktiv wird — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7709529278127426838
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Df6Yz5Lx-tx/
 
 **Stand der Recherche:** 2026-11-15
 
@@ -48,6 +48,7 @@ topics: ["ADHS", "Pharmakologie", "Stimulanzien"]
 
 ## Changelogs
 
-- 2026-11-15: Quellenliste angelegt. Der im Rohmaterial genannte zweistufige Umbau („gespalten in den aktiven Hauptwirkstoff Lisdexamfetamin, welcher dann erst in Dexamfetamin umgewandelt wird“) wurde als Sachfehler aus dem Schnitt entfernt – die Hydrolyse ist einstufig.
+- 2026-11-25: Videolinks eingefügt.
+- 2026-11-15: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

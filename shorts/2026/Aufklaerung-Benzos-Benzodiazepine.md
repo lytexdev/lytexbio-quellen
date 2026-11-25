@@ -8,9 +8,9 @@ topics: ["Drogen", "Harm Reduction", "Pharmakologie"]
 
 # Benzos – Aufklärung & Safer Use — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7710274721350257942
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Df9-ieOCLTd/
 
 **Stand der Recherche:** 2026-11-12
 
@@ -39,6 +39,7 @@ topics: ["Drogen", "Harm Reduction", "Pharmakologie"]
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-12: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

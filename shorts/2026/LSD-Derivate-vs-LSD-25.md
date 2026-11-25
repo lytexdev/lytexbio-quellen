@@ -8,9 +8,9 @@ topics: ["Drogenaufklärung", "Harm Reduction", "Psychedelika", "Research Chemic
 
 # LSD-Derivate vs. echtes LSD-25 — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7711644352006671619
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgHzF6Px_g8/
 
 **Stand der Recherche:** 2026-11-23
 
@@ -43,6 +43,7 @@ topics: ["Drogenaufklärung", "Harm Reduction", "Psychedelika", "Research Chemic
 
 ## Changelogs
 
+- 2026-11-25: Videolinks eingefügt.
 - 2026-11-24: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung. Dieses Video ist Drogenaufklärung und Harm Reduction und kein Aufruf zum Konsum.
