@@ -8,9 +8,9 @@ topics: ["Blutwerte", "Krafttraining", "Labordiagnostik", "Kreatin", "Nierenfunk
 
 # Blutwerte bei Krafttraining — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7712115228695268610
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgMaU-gxXEN/
 
 **Stand der Recherche:** 2026-11-23
 
@@ -37,6 +37,7 @@ topics: ["Blutwerte", "Krafttraining", "Labordiagnostik", "Kreatin", "Nierenfunk
 
 ## Changelogs
 
+- 2026-11-26: Videolinks eingefügt.
 - 2026-11-23: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

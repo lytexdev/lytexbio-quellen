@@ -8,9 +8,9 @@ topics: ["Pharmakologie", "Magen-Darm", "Gesundheit"]
 
 # PPI – wie Pantoprazol und Omeprazol wirklich wirken — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7712026188654349590
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgKsd-9RkoO/
 
 **Stand der Recherche:** 2026-11-15
 
@@ -43,6 +43,7 @@ topics: ["Pharmakologie", "Magen-Darm", "Gesundheit"]
 
 ## Changelogs
 
+- 2026-11-26: Videolinks eingefügt.
 - 2026-11-15: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.
