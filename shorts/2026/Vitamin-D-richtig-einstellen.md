@@ -1,6 +1,6 @@
 ---
 title: "Wie man Vitamin D richtig einstellt"
-published: "2026-11-23"
+published: "2026-11-26"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Vitamin D", "Supplements", "Nährstoffe", "Blutwerte", "Knochengesundheit"]
