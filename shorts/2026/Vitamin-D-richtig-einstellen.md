@@ -8,9 +8,9 @@ topics: ["Vitamin D", "Supplements", "Nährstoffe", "Blutwerte", "Knochengesundh
 
 # Wie man Vitamin D richtig einstellt — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7712398077134392598
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgNYHGLReTD/
 
 **Stand der Recherche:** 2026-11-23
 
@@ -47,6 +47,7 @@ topics: ["Vitamin D", "Supplements", "Nährstoffe", "Blutwerte", "Knochengesundh
 
 ## Changelogs
 
+- 2026-11-27: Videolinks eingefügt.
 - 2026-11-23: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.
