@@ -24,16 +24,16 @@ Dieses öffentliche Repository sammelt die Studien, Reviews, Leitlinien und weit
 Auch zu meinen Kurzvideos findest du hier die zugehörigen Quellen. Da TikToks und Reels Inhalte stark verkürzen, liefern die Quellenlisten den Kontext und die Einschränkungen, die im Video selbst keinen Platz haben.
 
 <!-- SHORTS:START -->
+- **2026-11-30** — [Schlafen wie ein Baby – 5 Basics vor jedem Schlafsupplement](shorts/2026/Schlafen-wie-ein-Baby-5-Basics.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-27** — [Multivitamin: worauf es ankommt – Folat, Jod, Selen und Cholin](shorts/2026/Multivitamin-Cholin.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-27** — [Lion](shorts/2026/Lions-Mane-Pilz-Nootropikum.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-27** — [Eisenmangel: 5 Tipps, um Eisen-Supplements richtig einzunehmen](shorts/2026/Eisenmangel-Supplements-richtig-einnehmen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-26** — [Wie man Vitamin D richtig einstellt](shorts/2026/Vitamin-D-richtig-einstellen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-26** — [Blutwerte bei Krafttraining](shorts/2026/Blutwerte-bei-Krafttraining.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-25** — [PPI – wie Pantoprazol und Omeprazol wirklich wirken](shorts/2026/PPI-Pantoprazol-Omeprazol.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-25** — [Koffein, Kaffee und Energy Drinks](shorts/2026/Koffein-Kaffee-Energy-Drinks.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-11-24** — [Supplements mit Medikamenten-Potenz](shorts/2026/Supplements-mit-Medikamenten-Potenz.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-11-24** — [LSD-Derivate vs. echtes LSD-25](shorts/2026/LSD-Derivate-vs-LSD-25.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-23** — [Wie man Vitamin D richtig einstellt](shorts/2026/Vitamin-D-richtig-einstellen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-23** — [Koffein, Kaffee und Energy Drinks](shorts/2026/Koffein-Kaffee-Energy-Drinks.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-23** — [Blutwerte bei Krafttraining](shorts/2026/Blutwerte-bei-Krafttraining.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-19** — [Daridorexant – modernes Schlafmittel](shorts/2026/Schlaf-Daridorexant.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-18** — [Wie wirkt Ibuprofen und warum 800 mg nicht stärker gegen Schmerz hilft](shorts/2026/Wie-wirkt-Ibuprofen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-17** — [Wie entsteht eine Thrombose – Virchow-Trias, Lungenembolie und was wirklich vorbeugt](shorts/2026/Wie-entsteht-eine-Thrombose.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-17** — [Krebs-Mythen auf Social Media – basische Ernährung, Fleisch, Zuckerentzug und Vitamin D3](shorts/2026/Social-Media-Krebs-Mythen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-17** — [Kalorien und Kaloriendefizit – warum du zu- und abnimmst](shorts/2026/Kalorien-und-Kaloriendefizit.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-16** — [Aniracetam Nootropikum?](shorts/2026/Nootropika-Aniracetam.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 <!-- SHORTS:END -->
 
 ## Quellen finden
