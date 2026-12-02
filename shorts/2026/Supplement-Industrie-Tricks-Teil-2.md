@@ -1,6 +1,6 @@
 ---
 title: "Tricks der Supplement-Industrie – Teil 2: Marketing, das nach Wissenschaft klingt"
-published: "2026-11-30"
+published: "2026-12-03"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Supplements", "Nahrungsergänzungsmittel", "Studienfinanzierung", "Piperin", "Antioxidantien"]

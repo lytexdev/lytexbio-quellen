@@ -1,6 +1,6 @@
 ---
 title: "Diabetes-Typen im Vergleich – Typ 1, Typ 2, Schwangerschaftsdiabetes"
-published: "2026-11-31"
+published: "2026-12-01"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Diabetes", "Insulin", "Stoffwechsel", "Gesundheit", "Pharmakologie"]
@@ -8,9 +8,9 @@ topics: ["Diabetes", "Insulin", "Stoffwechsel", "Gesundheit", "Pharmakologie"]
 
 # Diabetes-Typen im Vergleich – Typ 1, Typ 2, Schwangerschaftsdiabetes — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7713995843321302294
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgZgA4Lxf5y/
 
 **Stand der Recherche:** 2026-11-27
 
@@ -58,6 +58,7 @@ topics: ["Diabetes", "Insulin", "Stoffwechsel", "Gesundheit", "Pharmakologie"]
 
 ## Changelogs
 
+- 2026-12-02: Videolinks eingefügt.
 - 2026-11-27: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

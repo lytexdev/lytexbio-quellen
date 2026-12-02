@@ -1,6 +1,6 @@
 ---
 title: "Tricks der Supplement-Industrie – Teil 1: Form, Prozent, Dosis, Geldgeber"
-published: "2026-11-30"
+published: "2026-12-02"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Supplements", "Nahrungsergänzungsmittel", "Verbraucherschutz", "Magnesium", "Studienfinanzierung"]
@@ -8,9 +8,9 @@ topics: ["Supplements", "Nahrungsergänzungsmittel", "Verbraucherschutz", "Magne
 
 # Tricks der Supplement-Industrie – Teil 1: Form, Prozent, Dosis, Geldgeber — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7714620239706737942
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/DgcH4QFCGLw/
 
 **Stand der Recherche:** 2026-11-30
 
@@ -51,6 +51,7 @@ topics: ["Supplements", "Nahrungsergänzungsmittel", "Verbraucherschutz", "Magne
 
 ## Changelogs
 
+- 2026-12-02: Videolinks eingefügt.
 - 2026-11-30: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

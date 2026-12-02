@@ -1,6 +1,6 @@
 ---
 title: "Tricks der Supplement-Industrie – Teil 3: Was „laborgeprüft“ wirklich heißt"
-published: "2026-11-30"
+published: "2026-12-04"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Supplements", "Nahrungsergänzungsmittel", "Laboranalyse", "Omega-3", "Verbraucherschutz"]
