@@ -24,16 +24,16 @@ Dieses öffentliche Repository sammelt die Studien, Reviews, Leitlinien und weit
 Auch zu meinen Kurzvideos findest du hier die zugehörigen Quellen. Da TikToks und Reels Inhalte stark verkürzen, liefern die Quellenlisten den Kontext und die Einschränkungen, die im Video selbst keinen Platz haben.
 
 <!-- SHORTS:START -->
-- **2026-11-30** — [Tricks der Supplement-Industrie – Teil 3: Was „laborgeprüft“ wirklich heißt](shorts/2026/Supplement-Industrie-Tricks-Teil-3.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-30** — [Tricks der Supplement-Industrie – Teil 2: Marketing, das nach Wissenschaft klingt](shorts/2026/Supplement-Industrie-Tricks-Teil-2.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-30** — [Tricks der Supplement-Industrie – Teil 1: Form, Prozent, Dosis, Geldgeber](shorts/2026/Supplement-Industrie-Tricks-Teil-1.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-08** — [Supplement-Tierlist: Magnesiumformen](shorts/2026/Supplement-Tierlist-Magnesiumformen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-07** — [Supplement-Tierlist: Antioxidantien](shorts/2026/Supplement-Tierlist-Antioxidantien.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-06** — [Supplement-Tierlist: Vitamine & Mineralien](shorts/2026/Supplement-Tierlist-Vitamine-Mineralien.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-04** — [Tricks der Supplement-Industrie – Teil 3: Was „laborgeprüft“ wirklich heißt](shorts/2026/Supplement-Industrie-Tricks-Teil-3.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-03** — [Tricks der Supplement-Industrie – Teil 2: Marketing, das nach Wissenschaft klingt](shorts/2026/Supplement-Industrie-Tricks-Teil-2.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-02** — [Tricks der Supplement-Industrie – Teil 1: Form, Prozent, Dosis, Geldgeber](shorts/2026/Supplement-Industrie-Tricks-Teil-1.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-01** — [Diabetes-Typen im Vergleich – Typ 1, Typ 2, Schwangerschaftsdiabetes](shorts/2026/Diabetes-Typen-Vergleich.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-11-30** — [Schlafen wie ein Baby – 5 Basics vor jedem Schlafsupplement](shorts/2026/Schlafen-wie-ein-Baby-5-Basics.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-11-27** — [Multivitamin: worauf es ankommt – Folat, Jod, Selen und Cholin](shorts/2026/Multivitamin-Cholin.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-11-27** — [Lion](shorts/2026/Lions-Mane-Pilz-Nootropikum.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-27** — [Eisenmangel: 5 Tipps, um Eisen-Supplements richtig einzunehmen](shorts/2026/Eisenmangel-Supplements-richtig-einnehmen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-26** — [Wie man Vitamin D richtig einstellt](shorts/2026/Vitamin-D-richtig-einstellen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-26** — [Blutwerte bei Krafttraining](shorts/2026/Blutwerte-bei-Krafttraining.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-25** — [PPI – wie Pantoprazol und Omeprazol wirklich wirken](shorts/2026/PPI-Pantoprazol-Omeprazol.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 <!-- SHORTS:END -->
 
 ## Quellen finden
