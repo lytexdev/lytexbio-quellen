@@ -8,9 +8,9 @@ topics: ["Supplements", "Nahrungsergänzungsmittel", "Laboranalyse", "Omega-3", 
 
 # Tricks der Supplement-Industrie – Teil 3: Was „laborgeprüft“ wirklich heißt — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7715745387746823446
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Dgj7h2giogo/
 
 **Stand der Recherche:** 2026-11-30
 
@@ -54,6 +54,7 @@ topics: ["Supplements", "Nahrungsergänzungsmittel", "Laboranalyse", "Omega-3", 
 
 ## Changelogs
 
+- 2026-12-08: Videolinks eingefügt.
 - 2026-11-30: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.

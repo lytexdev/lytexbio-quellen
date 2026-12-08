@@ -8,9 +8,9 @@ topics: ["Supplements", "Nahrungsergänzungsmittel", "Studienfinanzierung", "Pip
 
 # Tricks der Supplement-Industrie – Teil 2: Marketing, das nach Wissenschaft klingt — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/video/VIDEO_ID/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7714675371903388950
 
-**Instagram:** https://www.instagram.com/reel/REEL_ID/
+**Instagram:** https://www.instagram.com/p/Dgei1clxhr4/
 
 **Stand der Recherche:** 2026-11-30
 
@@ -51,6 +51,7 @@ topics: ["Supplements", "Nahrungsergänzungsmittel", "Studienfinanzierung", "Pip
 
 ## Changelogs
 
+- 2026-12-08: Videolinks eingefügt.
 - 2026-11-30: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ist keine individuelle medizinische Beratung.
