@@ -1,6 +1,6 @@
 ---
 title: "Eisenmangel beheben – Tierlist"
-published: "2026-12-15"
+published: "2026-12-18"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Eisen", "Supplements", "Ernährung", "Blutwerte"]

@@ -24,16 +24,16 @@ Dieses öffentliche Repository sammelt die Studien, Reviews, Leitlinien und weit
 Auch zu meinen Kurzvideos findest du hier die zugehörigen Quellen. Da TikToks und Reels Inhalte stark verkürzen, liefern die Quellenlisten den Kontext und die Einschränkungen, die im Video selbst keinen Platz haben.
 
 <!-- SHORTS:START -->
+- **2026-12-18** — [Eisenmangel beheben – Tierlist](shorts/2026/Eisenmangel-Behebung-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-17** — [Longevity-Supplements – Tierlist](shorts/2026/Longevity-Supplement-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-14** — [Schlaf-Supplements – Tierlist](shorts/2026/Schlaf-Supplement-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-13** — [Stack für Prüfungs- und Klausurphasen](shorts/2026/Stack-Pruefung-Klausurphasen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-12** — [Häufige Wechselwirkungen bei Medikamenten](shorts/2026/Haeufige-Wechselwirkungen-Medikamente.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-11** — [Evidenzbasierte Lernmethoden](shorts/2026/Evidenzbasierte-Lernmethoden.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-10** — [Vitamine & Mineralien bei ADHS-Medikamenten](shorts/2026/Vitamine-Mineralien-ADHS-Medikamente.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-09** — [Die wissenschaftlich optimale Schlafdauer](shorts/2026/Wissenschaftlich-optimale-Schlafdauer.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-08** — [Supplement-Tierlist: Magnesiumformen](shorts/2026/Supplement-Tierlist-Magnesiumformen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-07** — [Supplement-Tierlist: Antioxidantien](shorts/2026/Supplement-Tierlist-Antioxidantien.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-06** — [Supplement-Tierlist: Vitamine & Mineralien](shorts/2026/Supplement-Tierlist-Vitamine-Mineralien.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-04** — [Tricks der Supplement-Industrie – Teil 3: Was „laborgeprüft“ wirklich heißt](shorts/2026/Supplement-Industrie-Tricks-Teil-3.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-03** — [Tricks der Supplement-Industrie – Teil 2: Marketing, das nach Wissenschaft klingt](shorts/2026/Supplement-Industrie-Tricks-Teil-2.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-02** — [Tricks der Supplement-Industrie – Teil 1: Form, Prozent, Dosis, Geldgeber](shorts/2026/Supplement-Industrie-Tricks-Teil-1.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-01** — [Diabetes-Typen im Vergleich – Typ 1, Typ 2, Schwangerschaftsdiabetes](shorts/2026/Diabetes-Typen-Vergleich.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-30** — [Schlafen wie ein Baby – 5 Basics vor jedem Schlafsupplement](shorts/2026/Schlafen-wie-ein-Baby-5-Basics.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-27** — [Multivitamin: worauf es ankommt – Folat, Jod, Selen und Cholin](shorts/2026/Multivitamin-Cholin.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-11-27** — [Lion](shorts/2026/Lions-Mane-Pilz-Nootropikum.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 <!-- SHORTS:END -->
 
 ## Quellen finden

@@ -1,6 +1,6 @@
 ---
 title: "Longevity-Supplements – Tierlist"
-published: "2026-12-16"
+published: "2026-12-17"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Longevity", "Supplements", "Biohacking", "Altern"]
