@@ -1,6 +1,6 @@
 ---
 title: "Nur 3 Supplements – welche wären es?"
-published: "2026-12-23"
+published: "2026-12-26"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Supplements", "Omega-3", "Vitamin D", "Multivitamin", "Ernährung"]

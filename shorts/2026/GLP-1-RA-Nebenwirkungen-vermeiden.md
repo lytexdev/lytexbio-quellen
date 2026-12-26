@@ -1,6 +1,6 @@
 ---
 title: "GLP-1-RA: Nebenwirkungen vermeiden"
-published: "2026-12-22"
+published: "2026-12-27"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["GLP-1", "Pharmakologie", "Abnehmen", "Nebenwirkungen", "Ernährung"]
