@@ -8,9 +8,9 @@ topics: ["GLP-1", "Pharmakologie", "Abnehmen", "Nebenwirkungen", "Ernährung"]
 
 # GLP-1-RA: Nebenwirkungen vermeiden — Quellen
 
-**TikTok:** https://www.tiktok.com/@lytexbio/
+**TikTok:** https://www.tiktok.com/@lytexbio/video/7724006972890025238
 
-**Instagram:** https://www.instagram.com/lytexbio/
+**Instagram:** https://www.instagram.com/p/DhdQaKGivIc/
 
 **Stand der Recherche:** 2026-12-17
 
@@ -56,6 +56,7 @@ topics: ["GLP-1", "Pharmakologie", "Abnehmen", "Nebenwirkungen", "Ernährung"]
 
 ## Changelogs
 
+- 2026-12-28: Videolinks eingefügt.
 - 2026-12-17: Quellenliste angelegt.
 
 > Kurzvideos vereinfachen stark. Diese Zusammenstellung dient der wissenschaftlichen Transparenz und ersetzt keine ärztliche Beratung. Medikamente wie Semaglutid oder Tirzepatid nur nach ärztlicher Verordnung und Begleitung.

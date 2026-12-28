@@ -20,7 +20,7 @@ def field(content, key):
 
 def sources():
     entries = []
-    for path in (ROOT / "videos").rglob("*.md"):
+    for path in (ROOT / "longform").rglob("*.md"):
         content = path.read_text(encoding="utf-8")
         title, published, video_id = (field(content, key) for key in ("title", "published", "youtube_id"))
         try:
