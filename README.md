@@ -15,8 +15,8 @@ Noch keine veröffentlichten Quelldateien vorhanden.
 
 ### Neueste YouTube-Videos
 
-- [Abnehm-Hacks TIERLIST: Was funktioniert wirklich?](https://www.youtube.com/watch?v=zENzkWrQNOM)
-- [Abnehmspritzen erklärt: Ozempic, Wegovy, Mounjaro & Retatrutid | Der große GLP-1 Guide!](https://www.youtube.com/watch?v=dFT2Pl85HoQ)
+- [Abnehm-Hacks TIERLIST: Was funktioniert wirklich?](https://www.youtube.com/watch?v=zENzkWrQNOM) · Quellenliste noch nicht hinterlegt
+- [Abnehmspritzen erklärt: Ozempic, Wegovy, Mounjaro & Retatrutid | Der große GLP-1 Guide!](https://www.youtube.com/watch?v=dFT2Pl85HoQ) · Quellenliste noch nicht hinterlegt
 <!-- AUTO:END -->
 
 ## TikToks & Instagram Reels
@@ -24,6 +24,9 @@ Noch keine veröffentlichten Quelldateien vorhanden.
 Auch zu meinen Kurzvideos findest du hier die zugehörigen Quellen. Da TikToks und Reels Inhalte stark verkürzen, liefern die Quellenlisten den Kontext und die Einschränkungen, die im Video selbst keinen Platz haben.
 
 <!-- SHORTS:START -->
+- **2026-12-30** — [Was ist eigentlich eine Droge?](shorts/2026/Definition-Droge.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-29** — [Langzeitgedächtnis verbessern](shorts/2026/Langzeitgedaechtnis-verbessern.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2026-12-28** — [Kurzzeitgedächtnis verbessern](shorts/2026/Kurzzeitgedaechtnis-verbessern.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-27** — [GLP-1-RA: Nebenwirkungen vermeiden](shorts/2026/GLP-1-RA-Nebenwirkungen-vermeiden.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-26** — [Nur 3 Supplements – welche wären es?](shorts/2026/Nur-3-Supplements.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-21** — [Tierlist: Testo-Booster-Supplements](shorts/2026/Tierlist-Testo-Booster-Supplements.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
@@ -31,9 +34,6 @@ Auch zu meinen Kurzvideos findest du hier die zugehörigen Quellen. Da TikToks u
 - **2026-12-18** — [Eisenmangel beheben – Tierlist](shorts/2026/Eisenmangel-Behebung-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-17** — [Longevity-Supplements – Tierlist](shorts/2026/Longevity-Supplement-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-14** — [Schlaf-Supplements – Tierlist](shorts/2026/Schlaf-Supplement-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-13** — [Stack für Prüfungs- und Klausurphasen](shorts/2026/Stack-Pruefung-Klausurphasen.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-12** — [Häufige Wechselwirkungen bei Medikamenten](shorts/2026/Haeufige-Wechselwirkungen-Medikamente.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-11** — [Evidenzbasierte Lernmethoden](shorts/2026/Evidenzbasierte-Lernmethoden.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 <!-- SHORTS:END -->
 
 ## Quellen finden
