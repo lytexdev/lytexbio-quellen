@@ -1,6 +1,6 @@
 ---
 title: "Was ist eigentlich eine Droge?"
-published: "2026-12-30"
+published: "2027-01-02"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Pharmakologie", "Drogen", "Harm Reduction", "Recht"]
