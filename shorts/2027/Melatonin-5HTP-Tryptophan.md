@@ -1,6 +1,6 @@
 ---
 title: "Tryptophan, 5-HTP oder Melatonin direkt?"
-published: "2027-01-07"
+published: "2027-01-03"
 tiktok_url: "https://www.tiktok.com/@lytexbio/"
 instagram_url: "https://www.instagram.com/lytexbio/"
 topics: ["Schlaf", "Supplements", "Melatonin"]

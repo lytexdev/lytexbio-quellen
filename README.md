@@ -15,6 +15,7 @@ Noch keine veröffentlichten Quelldateien vorhanden.
 
 ### Neueste YouTube-Videos
 
+- [Gewohnheiten, Supplements & Medikamente für den Schlaf | Tierlist](https://www.youtube.com/watch?v=KWHcR01934w) · Quellenliste noch nicht hinterlegt
 - [Abnehm-Hacks TIERLIST: Was funktioniert wirklich?](https://www.youtube.com/watch?v=zENzkWrQNOM) · Quellenliste noch nicht hinterlegt
 - [Abnehmspritzen erklärt: Ozempic, Wegovy, Mounjaro & Retatrutid | Der große GLP-1 Guide!](https://www.youtube.com/watch?v=dFT2Pl85HoQ) · Quellenliste noch nicht hinterlegt
 <!-- AUTO:END -->
@@ -24,16 +25,16 @@ Noch keine veröffentlichten Quelldateien vorhanden.
 Auch zu meinen Kurzvideos findest du hier die zugehörigen Quellen. Da TikToks und Reels Inhalte stark verkürzen, liefern die Quellenlisten den Kontext und die Einschränkungen, die im Video selbst keinen Platz haben.
 
 <!-- SHORTS:START -->
-- **2026-12-30** — [Was ist eigentlich eine Droge?](shorts/2026/Definition-Droge.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2027-01-08** — [Supplements zum Schlafen: Mein eigener Stack](shorts/2027/Schlaf-Supplement-Stack.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2027-01-06** — [Cortisol & Schlaf: Ashwagandha oder Phosphatidylserin?](shorts/2027/Ashwagandha-Phosphatidylserin.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2027-01-05** — [6 Schlaf-Hacks, die ich mir spare](shorts/2027/Schlaf-Hacks-Cope.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2027-01-04** — [Bevor du Geld ausgibst: 5 Schlaf-Basics](shorts/2027/Schlaf-Basics-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2027-01-03** — [Tryptophan, 5-HTP oder Melatonin direkt?](shorts/2027/Melatonin-5HTP-Tryptophan.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2027-01-03** — [Benzos zum Schlafen? 3 Schlafmittel im Ranking](shorts/2027/Schlafmittel-Benzos-Daridorexant.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
+- **2027-01-02** — [Was ist eigentlich eine Droge?](shorts/2027/Definition-Droge.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-29** — [Langzeitgedächtnis verbessern](shorts/2026/Langzeitgedaechtnis-verbessern.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-28** — [Kurzzeitgedächtnis verbessern](shorts/2026/Kurzzeitgedaechtnis-verbessern.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 - **2026-12-27** — [GLP-1-RA: Nebenwirkungen vermeiden](shorts/2026/GLP-1-RA-Nebenwirkungen-vermeiden.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-26** — [Nur 3 Supplements – welche wären es?](shorts/2026/Nur-3-Supplements.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-21** — [Tierlist: Testo-Booster-Supplements](shorts/2026/Tierlist-Testo-Booster-Supplements.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-20** — [Pre-, Intra- und Post-Workout erklärt](shorts/2026/Erklaerung-Pre-Intra-Postworkout.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-18** — [Eisenmangel beheben – Tierlist](shorts/2026/Eisenmangel-Behebung-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-17** — [Longevity-Supplements – Tierlist](shorts/2026/Longevity-Supplement-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
-- **2026-12-14** — [Schlaf-Supplements – Tierlist](shorts/2026/Schlaf-Supplement-Tierlist.md) · [TikTok](https://www.tiktok.com/@lytexbio/) · [Instagram](https://www.instagram.com/lytexbio/)
 <!-- SHORTS:END -->
 
 ## Quellen finden

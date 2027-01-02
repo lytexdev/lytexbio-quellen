@@ -1,7 +1,7 @@
 ---
 title: "Schlaf-Tierlist: 28 Gewohnheiten, Supplements und Medikamente"
-youtube_url: ""
-published: ""
+youtube_url: "https://youtu.be/KWHcR01934w"
+published: "2027-01-02"
 topics: ["Schlaf", "Supplements", "Medikamente", "Biohacking"]
 ---
 
@@ -89,8 +89,6 @@ Vitamin B5: In PubMed haben wir keine Schlafstudie mit Pantothensäure als Einze
 40. **Blume C, Garbazza C, Spitschan M (2019). Effects of light on human circadian rhythms, sleep and mood.** *Somnologie (Berl) 23(3):147–156*. DOI: https://doi.org/10.1007/s11818-019-00215-x — Übersicht: Der Nucleus suprachiasmaticus im Hypothalamus wird über die Netzhaut auf den 24-Stunden-Tag synchronisiert; nächtliches Licht verändert zirkadiane Rhythmen und Schlaf, Licht lässt sich therapeutisch nutzen. Grenze: narrative Übersicht.
 41. **Fachinformation Trazodon-neuraxpharm 100 mg (Stand 04/2023).** fachinfo.de. https://www.fachinfo.de/pdf/021416 — Anwendungsgebiet: depressive Erkrankungen; Priapismus als seltene Nebenwirkung.
 42. **European Medicines Agency. Circadin (Melatonin retardiert) – EPAR.** https://www.ema.europa.eu/en/medicines/human/EPAR/circadin (abgerufen 28.12.2026) — Zugelassen als Monotherapie zur Kurzzeitbehandlung der primären Insomnie mit schlechter Schlafqualität ab 55 Jahren.
-43. **Foto:** Produktfotos und Schlafmaskenbild (Melatonin, Tavor, Xanax, Clonazepam, Quviviq, Trazodon, Circadin, Rotlichtbrille, Ohrstöpsel, Nasenpflaster, Schlafmaske) – vom Kanal bereitgestellt, Urheber und Lizenz nicht dokumentiert.
-44. **Musik:** Kevin MacLeod, „Chill Wave“ (nur unter der Werbekarte) – incompetech.com, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## Korrekturen und Updates
 
